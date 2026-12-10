@@ -137,3 +137,9 @@ scripts/build-app.sh       Builds build/RowBuddy.app
   ```bash
   swift build -c release && .build/release/RowBuddy --screenshots docs/images
   ```
+
+---
+
+## License
+
+MIT — see [LICENSE](LICENSE).
